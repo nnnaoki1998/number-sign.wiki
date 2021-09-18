@@ -8,14 +8,15 @@
 |create_time|   timestamp|current_timestamp|  | o|  |  |  |  |
 
 ### note
-|     column|    datatype|          default|PK|NN|UQ|     FK|AI|UN|
-|-----------|------------|-----------------|--|--|--|-------|--|--|
-|         id|         int|                 | o| o|  |       | o| o|
-|    user_id|         int|                 | o| o|  |user.id|  | o|
-|      title|varchar(255)|                 |  | o|  |       |  |  |
-|    content|        text|                 |  | o|  |       |  |  |
-|update_time|   timestamp|current_timestamp|  | o|  |       |  |  |
-|create_time|   timestamp|current_timestamp|  | o|  |       |  |  |
+|     column|            datatype|          default|PK|NN|UQ|     FK|AI|UN|
+|-----------|--------------------|-----------------|--|--|--|-------|--|--|
+|         id|                 int|                 | o| o|  |       | o| o|
+|    user_id|                 int|                 | o| o|  |user.id|  | o|
+|      title|        varchar(255)|                 |  | o|  |       |  |  |
+|    content|                text|                 |  | o|  |       |  |  |
+|     status|enum(active,trashed)|           active|  | o|  |       |  |  |
+|update_time|           timestamp|current_timestamp|  | o|  |       |  |  |
+|create_time|           timestamp|current_timestamp|  | o|  |       |  |  |
 
 ### template
 |     column| datatype|          default|PK|NN|UQ|FK|AI|UN|
