@@ -18,9 +18,19 @@
 |update_time|           timestamp|current_timestamp|  | o|  |       |  |  |
 |create_time|           timestamp|current_timestamp|  | o|  |       |  |  |
 
+### folder
+|     column|            datatype|          default|PK|NN|UQ|     FK|AI|UN|
+|-----------|--------------------|-----------------|--|--|--|-------|--|--|
+|         id|                 int|                 | o| o|  |       | o| o|
+|    user_id|                 int|                 | o| o|  |user.id|  | o|
+|       name|        varchar(255)|                 |  | o|  |       |  |  |
+|     status|enum(active,trashed)|           active|  | o|  |       |  |  |
+|update_time|           timestamp|current_timestamp|  | o|  |       |  |  |
+|create_time|           timestamp|current_timestamp|  | o|  |       |  |  |
+
 ### template
 |     column| datatype|          default|PK|NN|UQ|FK|AI|UN|
 |-----------|---------|-----------------|--|--|--|--|--|--|
-|           |         |       ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss          |  |  |  |  |  |  |
+|           |         |                 |  |  |  |  |  |  |
 |update_time|timestamp|current_timestamp|  | o|  |  |  |  |
 |create_time|timestamp|current_timestamp|  | o|  |  |  |  |
